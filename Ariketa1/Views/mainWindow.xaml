@@ -1,0 +1,123 @@
+<Window x:Class="Ariketa1.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="clr-namespace:Ariketa1.ViewModels"
+        xmlns:views="clr-namespace:Ariketa1.Views"
+        Title="Eserleku Erreserba Sistema"
+        Height="700" Width="900"
+        WindowStartupLocation="CenterScreen">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="300"/>
+        </Grid.ColumnDefinitions>
+
+        <TextBlock Grid.Row="0" Grid.ColumnSpan="2" Text="ESERLEKU ERRESERBA SISTEMA"
+                   FontSize="20" FontWeight="Bold"
+                   HorizontalAlignment="Center"
+                   Margin="10" Foreground="Navy"/>
+
+        <StackPanel Grid.Row="1" Grid.ColumnSpan="2" Orientation="Horizontal" Margin="10">
+            <TextBlock Text="Garraio Mota:"
+                       VerticalAlignment="Center" Margin="5"/>
+            <ComboBox ItemsSource="{Binding TransportTypes}"
+                      SelectedItem="{Binding SelectedTransport}"
+                      Width="100" Margin="5"/>
+
+            <TextBlock Text="Bidaiaren Data:"
+                       VerticalAlignment="Center" Margin="5"/>
+            <DatePicker SelectedDate="{Binding SelectedDate}"
+                        Width="120" Margin="5"/>
+        </StackPanel>
+
+        <ScrollViewer Grid.Row="2" Grid.Column="0" VerticalScrollBarVisibility="Auto" Margin="10">
+            <ItemsControl ItemsSource="{Binding Seats}">
+                <ItemsControl.ItemsPanel>
+                    <ItemsPanelTemplate>
+                        <WrapPanel Orientation="Horizontal"/>
+                    </ItemsPanelTemplate>
+                </ItemsControl.ItemsPanel>
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <ContentControl Content="{Binding}">
+                            <ContentControl.Resources>
+                                <DataTemplate DataType="{x:Type vm:SeatViewModel}">
+                                    <views:SeatControl/>
+                                </DataTemplate>
+                            </ContentControl.Resources>
+                        </ContentControl>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+        </ScrollViewer>
+
+        <Border Grid.Row="2" Grid.Column="1" Grid.RowSpan="2"
+                BorderBrush="Gray" BorderThickness="1" Margin="10">
+            <DockPanel>
+                <TextBlock DockPanel.Dock="Top" Text="ERRESERBA AKTIBOAK"
+                           FontWeight="Bold" Background="LightGray"
+                           Padding="10" TextAlignment="Center"/>
+                <ListView ItemsSource="{Binding Reservations}"
+                          SelectedItem="{Binding SelectedReservation}"
+                          ScrollViewer.VerticalScrollBarVisibility="Auto">
+                    <ListView.View>
+                        <GridView>
+                            <GridViewColumn Header="Bidaiaria" DisplayMemberBinding="{Binding PassengerName}" Width="100"/>
+                            <GridViewColumn Header="Eserlekua" DisplayMemberBinding="{Binding SeatId}" Width="60"/>
+                            <GridViewColumn Header="Data" DisplayMemberBinding="{Binding TravelDate, StringFormat=dd/MM/yyyy}" Width="80"/>
+                            <GridViewColumn Header="Garraioa" DisplayMemberBinding="{Binding TransportType}" Width="80"/>
+                        </GridView>
+                    </ListView.View>
+                </ListView>
+            </DockPanel>
+        </Border>
+
+        <Border Grid.Row="3" Grid.Column="0" Background="LightGray" Padding="10">
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <TextBlock Text="Hautatutako Eserlekua:"
+                           FontWeight="Bold" Margin="0,0,10,0"/>
+                <TextBlock Text="{Binding SelectedSeat.SeatNumber, 
+                                 StringFormat='Eserlekua: {0}'}"
+                           Margin="0,0,20,0"/>
+                <TextBlock Text="{Binding SelectedSeat.Price, 
+                                 StringFormat='Prezioa: {0:C}'}"
+                           Margin="0,0,20,0"/>
+                <TextBlock Text="{Binding SelectedSeat.Class, 
+                                 StringFormat='Klasea: {0}'}"
+                           Margin="0,0,20,0"/>
+                <Button Content="Erreserbatu"
+                        Command="{Binding MakeReservationCommand}"
+                        Padding="15,5" FontWeight="Bold" Background="LightGreen"/>
+            </StackPanel>
+        </Border>
+
+        <Border Grid.Row="4" Grid.ColumnSpan="2" Background="LightCoral" Padding="10">
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center">
+                <TextBlock Text="Hautatutako Erreserba:"
+                           FontWeight="Bold" Margin="0,0,10,0" VerticalAlignment="Center"/>
+                <TextBlock Text="{Binding SelectedReservation.PassengerName, 
+                                 StringFormat='Bidaiaria: {0}'}"
+                           Margin="0,0,20,0" VerticalAlignment="Center"/>
+                <TextBlock Text="{Binding SelectedReservation.TravelDate, 
+                                 StringFormat='Data: {0:dd/MM/yyyy}'}"
+                           Margin="0,0,20,0" VerticalAlignment="Center"/>
+                <TextBlock Text="{Binding SelectedReservation.TransportType, 
+                                 StringFormat='Garraioa: {0}'}"
+                           Margin="0,0,20,0" VerticalAlignment="Center"/>
+
+                <Button Content="ERRESERBA EZEZTATU"
+                        Command="{Binding CancelReservationCommand}"
+                        FontWeight="Bold" Padding="20,10"
+                        Background="DarkRed" Foreground="White" BorderBrush="DarkRed"
+                        Margin="20,0,0,0"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

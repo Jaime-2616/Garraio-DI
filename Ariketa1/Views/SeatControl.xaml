@@ -1,0 +1,39 @@
+<UserControl x:Class="Ariketa1.Views.SeatControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Width="60" Height="60">
+    <Border Background="{Binding BackgroundColor}" 
+            BorderBrush="Black" 
+            BorderThickness="1"
+            CornerRadius="5">
+        <Button Content="{Binding DisplayText}" 
+                Background="Transparent" 
+                BorderThickness="0"
+                Command="{Binding SelectCommand}"
+                CommandParameter="{Binding}"
+                Cursor="Hand">
+            <Button.Style>
+                <Style TargetType="Button">
+                    <Setter Property="Template">
+                        <Setter.Value>
+                            <ControlTemplate TargetType="Button">
+                                <Border Background="{TemplateBinding Background}" 
+                                        CornerRadius="5">
+                                    <ContentPresenter HorizontalAlignment="Center" 
+                                                      VerticalAlignment="Center"/>
+                                </Border>
+                            </ControlTemplate>
+                        </Setter.Value>
+                    </Setter>
+                </Style>
+            </Button.Style>
+            <Button.Resources>
+                <Style TargetType="TextBlock">
+                    <Setter Property="TextAlignment" Value="Center"/>
+                    <Setter Property="FontWeight" Value="Bold"/>
+                    <Setter Property="Foreground" Value="{Binding TextColor}"/>
+                </Style>
+            </Button.Resources>
+        </Button>
+    </Border>
+</UserControl>

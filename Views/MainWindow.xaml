@@ -1,0 +1,110 @@
+<Window x:Class="Ariketa1.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="clr-namespace:Ariketa1.ViewModels"
+        xmlns:views="clr-namespace:Ariketa1.Views"
+        Title="Sistema de Reserva de Asientos" 
+        Height="600" Width="800"
+        WindowStartupLocation="CenterScreen">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <TextBlock Grid.Row="0" Text="SISTEMA DE RESERVA DE ASIENTOS" 
+                   FontSize="20" FontWeight="Bold" 
+                   HorizontalAlignment="Center" 
+                   Margin="10" Foreground="Navy"/>
+
+        <!-- Controls -->
+        <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="10">
+            <TextBlock Text="Tipo de Transporte:" 
+                       VerticalAlignment="Center" Margin="5"/>
+            <ComboBox ItemsSource="{Binding TransportTypes}" 
+                      SelectedItem="{Binding SelectedTransport}" 
+                      Width="100" Margin="5"/>
+
+            <TextBlock Text="Fecha de Viaje:" 
+                       VerticalAlignment="Center" Margin="5"/>
+            <DatePicker SelectedDate="{Binding SelectedDate}" 
+                        Width="120" Margin="5"/>
+        </StackPanel>
+
+        <!-- Seats Grid -->
+        <ScrollViewer Grid.Row="2" VerticalScrollBarVisibility="Auto">
+            <ItemsControl ItemsSource="{Binding Seats}">
+                <ItemsControl.ItemsPanel>
+                    <ItemsPanelTemplate>
+                        <WrapPanel Orientation="Horizontal"/>
+                    </ItemsPanelTemplate>
+                </ItemsControl.ItemsPanel>
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <ContentControl Content="{Binding}">
+                            <ContentControl.Resources>
+                                <DataTemplate DataType="{x:Type vm:SeatViewModel}">
+                                    <views:SeatControl/>
+                                </DataTemplate>
+                            </ContentControl.Resources>
+                        </ContentControl>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+        </ScrollViewer>
+
+        <!-- Footer with Reservations list and actions -->
+        <Border Grid.Row="3" Background="LightGray" Padding="10">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="320" />
+                </Grid.ColumnDefinitions>
+
+                <!-- Selected seat + reserve and cancel-all buttons -->
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Left">
+                    <TextBlock Text="Asiento Seleccionado:" 
+                               FontWeight="Bold" Margin="0,0,10,0"/>
+                    <TextBlock Text="{Binding SelectedSeat.SeatNumber, 
+                                     StringFormat='Asiento: {0}'}" 
+                               Margin="0,0,20,0"/>
+                    <TextBlock Text="{Binding SelectedSeat.Price, 
+                                     StringFormat='Precio: {0:C}'}" 
+                               Margin="0,0,20,0"/>
+                    <TextBlock Text="{Binding SelectedSeat.Class, 
+                                     StringFormat='Clase: {0}'}" 
+                               Margin="0,0,20,0"/>
+                    <Button Content="Reservar" 
+                            Command="{Binding MakeReservationCommand}" 
+                            Padding="15,5" FontWeight="Bold" Margin="0,0,5,0"/>
+                    <!-- Cancel button placed right next to Reservar -->
+                    <Button Content="Cancelar reservas"
+                            Command="{Binding CancelAllReservationsCommand}"
+                            Padding="12,5" FontWeight="Bold"
+                            Background="Tomato" Foreground="White"/>
+                </StackPanel>
+
+                <!-- Reservations list with delete button -->
+                <ListView Grid.Column="1" ItemsSource="{Binding Reservations}" Margin="10,0,0,0"
+                          HorizontalAlignment="Right" Width="300">
+                    <ListView.ItemTemplate>
+                        <DataTemplate>
+                            <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                                <TextBlock Text="{Binding PassengerName}" Width="100" />
+                                <TextBlock Text="{Binding SeatId, StringFormat='Asiento: {0}'}" Width="80" />
+                                <TextBlock Text="{Binding TravelDate, StringFormat='dd/MM/yyyy'}" Width="80" />
+                                <Button Content="Eliminar"
+                                        Command="{Binding DataContext.DeleteReservationCommand, RelativeSource={RelativeSource AncestorType=Window}}"
+                                        CommandParameter="{Binding}"
+                                        Margin="5,0,0,0"/>
+                            </StackPanel>
+                        </DataTemplate>
+                    </ListView.ItemTemplate>
+                </ListView>
+            </Grid>
+        </Border>
+    </Grid>
+</Window>
