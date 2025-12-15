@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Ariketa1")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b91779108c00abca5370b97c3e64020526a70d8c")]
 [assembly: System.Reflection.AssemblyProductAttribute("Ariketa1")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Ariketa1")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -141,7 +141,117 @@
       "TravelDate": "2025-11-16T00:00:00",
       "TransportType": 2,
       "IsConfirmed": false,
-      "IsCancelled": false
+      "IsCancelled": true
+    },
+    {
+      "Id": 14,
+      "PassengerName": "fefwef",
+      "Email": "fwefwef",
+      "SeatId": 116,
+      "ReservationDate": "2025-11-14T13:06:05.1496383+01:00",
+      "TravelDate": "2025-11-15T00:00:00+01:00",
+      "TransportType": 1,
+      "IsConfirmed": false,
+      "IsCancelled": true
+    },
+    {
+      "Id": 15,
+      "PassengerName": "Jaime",
+      "Email": "fwefwefwef",
+      "SeatId": 146,
+      "ReservationDate": "2025-12-15T10:30:34.4566306+01:00",
+      "TravelDate": "2025-12-16T00:00:00+01:00",
+      "TransportType": 1,
+      "IsConfirmed": false,
+      "IsCancelled": true
+    },
+    {
+      "Id": 16,
+      "PassengerName": "jaime",
+      "Email": "fwefwefwe",
+      "SeatId": 23,
+      "ReservationDate": "2025-12-15T10:31:27.0813978+01:00",
+      "TravelDate": "2025-12-16T00:00:00",
+      "TransportType": 0,
+      "IsConfirmed": false,
+      "IsCancelled": true
+    },
+    {
+      "Id": 17,
+      "PassengerName": "jaime",
+      "Email": "dadada",
+      "SeatId": 116,
+      "ReservationDate": "2025-12-15T10:33:23.9563819+01:00",
+      "TravelDate": "2025-12-16T00:00:00+01:00",
+      "TransportType": 1,
+      "IsConfirmed": false,
+      "IsCancelled": true
+    },
+    {
+      "Id": 18,
+      "PassengerName": "fewfwe",
+      "Email": "fewfwefwe",
+      "SeatId": 116,
+      "ReservationDate": "2025-12-15T11:09:55.1738445+01:00",
+      "TravelDate": "2025-12-16T00:00:00+01:00",
+      "TransportType": 1,
+      "IsConfirmed": false,
+      "IsCancelled": true
+    },
+    {
+      "Id": 19,
+      "PassengerName": "fwefwef",
+      "Email": "fwfwfw",
+      "SeatId": 121,
+      "ReservationDate": "2025-12-15T11:10:09.99603+01:00",
+      "TravelDate": "2025-12-16T00:00:00+01:00",
+      "TransportType": 1,
+      "IsConfirmed": false,
+      "IsCancelled": true
+    },
+    {
+      "Id": 20,
+      "PassengerName": "fwefwef",
+      "Email": "fwefwefwe",
+      "SeatId": 121,
+      "ReservationDate": "2025-12-15T11:10:19.7241096+01:00",
+      "TravelDate": "2025-12-17T00:00:00",
+      "TransportType": 1,
+      "IsConfirmed": false,
+      "IsCancelled": true
+    },
+    {
+      "Id": 21,
+      "PassengerName": "wefwef",
+      "Email": "wefwefwe",
+      "SeatId": 121,
+      "ReservationDate": "2025-12-15T11:10:40.1481951+01:00",
+      "TravelDate": "2025-12-17T00:00:00",
+      "TransportType": 1,
+      "IsConfirmed": false,
+      "IsCancelled": true
+    },
+    {
+      "Id": 22,
+      "PassengerName": "qwdwqddqw",
+      "Email": "dqwdqwdqw",
+      "SeatId": 114,
+      "ReservationDate": "2025-12-15T13:27:19.2749965+01:00",
+      "TravelDate": "2025-12-16T00:00:00+01:00",
+      "TransportType": 1,
+      "IsConfirmed": false,
+      "IsCancelled": true
+    },
+    {
+      "Id": 23,
+      "PassengerName": "fwefwe",
+      "Email": "fwefwef",
+      "SeatId": 114,
+      "ReservationDate": "2025-12-15T13:27:32.5739215+01:00",
+      "TravelDate": "2025-12-17T00:00:00",
+      "TransportType": 1,
+      "IsConfirmed": false,
+      "IsCancelled": true
     }
   ],
   "Seats": [

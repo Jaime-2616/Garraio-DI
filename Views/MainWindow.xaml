@@ -14,13 +14,11 @@
             <RowDefinition Height="Auto"/>
         </Grid.RowDefinitions>
 
-        <!-- Header -->
         <TextBlock Grid.Row="0" Text="SISTEMA DE RESERVA DE ASIENTOS" 
                    FontSize="20" FontWeight="Bold" 
                    HorizontalAlignment="Center" 
                    Margin="10" Foreground="Navy"/>
 
-        <!-- Controls -->
         <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="10">
             <TextBlock Text="Tipo de Transporte:" 
                        VerticalAlignment="Center" Margin="5"/>
@@ -34,7 +32,6 @@
                         Width="120" Margin="5"/>
         </StackPanel>
 
-        <!-- Seats Grid -->
         <ScrollViewer Grid.Row="2" VerticalScrollBarVisibility="Auto">
             <ItemsControl ItemsSource="{Binding Seats}">
                 <ItemsControl.ItemsPanel>
@@ -56,7 +53,6 @@
             </ItemsControl>
         </ScrollViewer>
 
-        <!-- Footer with Reservations list and actions -->
         <Border Grid.Row="3" Background="LightGray" Padding="10">
             <Grid>
                 <Grid.ColumnDefinitions>
@@ -64,7 +60,6 @@
                     <ColumnDefinition Width="320" />
                 </Grid.ColumnDefinitions>
 
-                <!-- Selected seat + reserve and cancel-all buttons -->
                 <StackPanel Orientation="Horizontal" HorizontalAlignment="Left">
                     <TextBlock Text="Asiento Seleccionado:" 
                                FontWeight="Bold" Margin="0,0,10,0"/>
@@ -80,14 +75,12 @@
                     <Button Content="Reservar" 
                             Command="{Binding MakeReservationCommand}" 
                             Padding="15,5" FontWeight="Bold" Margin="0,0,5,0"/>
-                    <!-- Cancel button placed right next to Reservar -->
                     <Button Content="Cancelar reservas"
                             Command="{Binding CancelAllReservationsCommand}"
                             Padding="12,5" FontWeight="Bold"
                             Background="Tomato" Foreground="White"/>
                 </StackPanel>
 
-                <!-- Reservations list with delete button -->
                 <ListView Grid.Column="1" ItemsSource="{Binding Reservations}" Margin="10,0,0,0"
                           HorizontalAlignment="Right" Width="300">
                     <ListView.ItemTemplate>

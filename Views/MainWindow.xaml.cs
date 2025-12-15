@@ -9,7 +9,6 @@ namespace Ariketa1.Views
         {
             InitializeComponent();
 
-            // Set the DataContext so XAML bindings (commands, Reservations collection) work
             DataContext = new MainViewModel();
         }
     }

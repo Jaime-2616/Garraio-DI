@@ -34,9 +34,7 @@
         <TextBox Grid.Row="3" Grid.Column="1" Text="{Binding Email}" 
                  Margin="10,5" Width="150"/>
 
-        <TextBlock Grid.Row="4" Grid.Column="0" Text="Bidaiaren Data:" Margin="0,5"/>
-        <DatePicker Grid.Row="4" Grid.Column="1" SelectedDate="{Binding TravelDate}" 
-                    Margin="10,5" Width="150"/>
+        <TextBlock Grid.Row="4" Grid.Column="0" Margin="0,5"/>
 
         <StackPanel Grid.Row="5" Grid.ColumnSpan="2" Orientation="Horizontal" 
                     HorizontalAlignment="Right" Margin="0,15,0,0">

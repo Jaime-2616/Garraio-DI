@@ -54,7 +54,7 @@ namespace Ariketa1.Views {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/Ariketa1;V1.0.0.0;component/views/mainwindow.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/Ariketa1;component/views/mainwindow.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\Views\mainWindow.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

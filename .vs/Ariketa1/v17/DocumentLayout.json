@@ -1,89 +1,18 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\",
+  "WorkspaceRootPath": "D:\\Jaime\\DI\\GarraioPublikoa\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{CD2B2525-33E5-4263-82AC-F3A9212CFC9F}|Ariketa1\\Ariketa1.csproj|d:\\jaime\\di\\garraiopublikoa-main\\garraiopublikoa-main\\ariketa1\\ariketa1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{CD2B2525-33E5-4263-82AC-F3A9212CFC9F}|Ariketa1\\Ariketa1.csproj|solutionrelative:ariketa1\\ariketa1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{CD2B2525-33E5-4263-82AC-F3A9212CFC9F}|Ariketa1\\Ariketa1.csproj|d:\\jaime\\di\\garraiopublikoa\\ariketa1\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CD2B2525-33E5-4263-82AC-F3A9212CFC9F}|Ariketa1\\Ariketa1.csproj|solutionrelative:ariketa1\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CD2B2525-33E5-4263-82AC-F3A9212CFC9F}|Ariketa1\\Ariketa1.csproj|d:\\jaime\\di\\garraiopublikoa-main\\garraiopublikoa-main\\ariketa1\\models\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CD2B2525-33E5-4263-82AC-F3A9212CFC9F}|Ariketa1\\Ariketa1.csproj|solutionrelative:ariketa1\\models\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CD2B2525-33E5-4263-82AC-F3A9212CFC9F}|Ariketa1\\Ariketa1.csproj|d:\\jaime\\di\\garraiopublikoa-main\\garraiopublikoa-main\\ariketa1\\views\\seatcontrol.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{CD2B2525-33E5-4263-82AC-F3A9212CFC9F}|Ariketa1\\Ariketa1.csproj|solutionrelative:ariketa1\\views\\seatcontrol.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CD2B2525-33E5-4263-82AC-F3A9212CFC9F}|Ariketa1\\Ariketa1.csproj|d:\\jaime\\di\\garraiopublikoa-main\\garraiopublikoa-main\\ariketa1\\views\\reserveddialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{CD2B2525-33E5-4263-82AC-F3A9212CFC9F}|Ariketa1\\Ariketa1.csproj|solutionrelative:ariketa1\\views\\reserveddialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CD2B2525-33E5-4263-82AC-F3A9212CFC9F}|Ariketa1\\Ariketa1.csproj|d:\\jaime\\di\\garraiopublikoa-main\\garraiopublikoa-main\\ariketa1\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{CD2B2525-33E5-4263-82AC-F3A9212CFC9F}|Ariketa1\\Ariketa1.csproj|solutionrelative:ariketa1\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CD2B2525-33E5-4263-82AC-F3A9212CFC9F}|Ariketa1\\Ariketa1.csproj|d:\\jaime\\di\\garraiopublikoa-main\\garraiopublikoa-main\\ariketa1\\views\\seatcontrol.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CD2B2525-33E5-4263-82AC-F3A9212CFC9F}|Ariketa1\\Ariketa1.csproj|solutionrelative:ariketa1\\views\\seatcontrol.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CD2B2525-33E5-4263-82AC-F3A9212CFC9F}|Ariketa1\\Ariketa1.csproj|d:\\jaime\\di\\garraiopublikoa-main\\garraiopublikoa-main\\ariketa1\\views\\reserveddialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CD2B2525-33E5-4263-82AC-F3A9212CFC9F}|Ariketa1\\Ariketa1.csproj|solutionrelative:ariketa1\\views\\reserveddialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CD2B2525-33E5-4263-82AC-F3A9212CFC9F}|Ariketa1\\Ariketa1.csproj|d:\\jaime\\di\\garraiopublikoa-main\\garraiopublikoa-main\\ariketa1\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CD2B2525-33E5-4263-82AC-F3A9212CFC9F}|Ariketa1\\Ariketa1.csproj|solutionrelative:ariketa1\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CD2B2525-33E5-4263-82AC-F3A9212CFC9F}|Ariketa1\\Ariketa1.csproj|d:\\jaime\\di\\garraiopublikoa-main\\garraiopublikoa-main\\ariketa1\\viewmodels\\seatviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CD2B2525-33E5-4263-82AC-F3A9212CFC9F}|Ariketa1\\Ariketa1.csproj|solutionrelative:ariketa1\\viewmodels\\seatviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CD2B2525-33E5-4263-82AC-F3A9212CFC9F}|Ariketa1\\Ariketa1.csproj|d:\\jaime\\di\\garraiopublikoa-main\\garraiopublikoa-main\\ariketa1\\viewmodels\\mainviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CD2B2525-33E5-4263-82AC-F3A9212CFC9F}|Ariketa1\\Ariketa1.csproj|solutionrelative:ariketa1\\viewmodels\\mainviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CD2B2525-33E5-4263-82AC-F3A9212CFC9F}|Ariketa1\\Ariketa1.csproj|d:\\jaime\\di\\garraiopublikoa-main\\garraiopublikoa-main\\ariketa1\\services\\reservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CD2B2525-33E5-4263-82AC-F3A9212CFC9F}|Ariketa1\\Ariketa1.csproj|solutionrelative:ariketa1\\services\\reservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CD2B2525-33E5-4263-82AC-F3A9212CFC9F}|Ariketa1\\Ariketa1.csproj|d:\\jaime\\di\\garraiopublikoa-main\\garraiopublikoa-main\\ariketa1\\models\\zonetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CD2B2525-33E5-4263-82AC-F3A9212CFC9F}|Ariketa1\\Ariketa1.csproj|solutionrelative:ariketa1\\models\\zonetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CD2B2525-33E5-4263-82AC-F3A9212CFC9F}|Ariketa1\\Ariketa1.csproj|d:\\jaime\\di\\garraiopublikoa-main\\garraiopublikoa-main\\ariketa1\\models\\seat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CD2B2525-33E5-4263-82AC-F3A9212CFC9F}|Ariketa1\\Ariketa1.csproj|solutionrelative:ariketa1\\models\\seat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CD2B2525-33E5-4263-82AC-F3A9212CFC9F}|Ariketa1\\Ariketa1.csproj|d:\\jaime\\di\\garraiopublikoa-main\\garraiopublikoa-main\\ariketa1\\views\\mainwindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{CD2B2525-33E5-4263-82AC-F3A9212CFC9F}|Ariketa1\\Ariketa1.csproj|solutionrelative:ariketa1\\views\\mainwindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\ViewModels\\MainViewModels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ViewModels\\MainViewModels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Views\\MainWindow.xaml||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Views\\MainWindow.xaml||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Views\\MainWindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Views\\MainWindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CD2B2525-33E5-4263-82AC-F3A9212CFC9F}|Ariketa1\\Ariketa1.csproj|d:\\jaime\\di\\garraiopublikoa-main\\garraiopublikoa-main\\ariketa1\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CD2B2525-33E5-4263-82AC-F3A9212CFC9F}|Ariketa1\\Ariketa1.csproj|solutionrelative:ariketa1\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\obj\\Debug\\net8.0-windows\\Views\\mainWindow.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Jaime\\DI\\GarraioPublikoa\\Ariketa1\\obj\\Debug\\net8.0-windows\\Views\\mainWindow.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Ariketa1\\obj\\Debug\\net8.0-windows\\Views\\mainWindow.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ik012982i18\\AppData\\Local\\Temp\\.vsdbgsrc\\b49ace08f4cd26a4f275d628999a0f91ccb8a1892704530d9e6f5bd1284082f1\\ResourcePart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CD2B2525-33E5-4263-82AC-F3A9212CFC9F}|Ariketa1\\Ariketa1.csproj|d:\\jaime\\di\\garraiopublikoa-main\\garraiopublikoa-main\\ariketa1\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{CD2B2525-33E5-4263-82AC-F3A9212CFC9F}|Ariketa1\\Ariketa1.csproj|solutionrelative:ariketa1\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Jaime\\DI\\GarraioPublikoa\\ViewModels\\MainViewModels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ViewModels\\MainViewModels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -93,273 +22,42 @@
       "DocumentGroups": [
         {
           "DockedHeight": 200,
-          "SelectedChildIndex": 8,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "ZoneType.cs",
-              "DocumentMoniker": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\Models\\ZoneType.cs",
-              "RelativeDocumentMoniker": "Ariketa1\\Models\\ZoneType.cs",
-              "ToolTip": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\Models\\ZoneType.cs",
-              "RelativeToolTip": "Ariketa1\\Models\\ZoneType.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-13T11:35:16.958Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "MainViewModels.cs",
-              "DocumentMoniker": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\ViewModels\\MainViewModels.cs",
-              "RelativeDocumentMoniker": "Ariketa1\\ViewModels\\MainViewModels.cs",
-              "ToolTip": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\ViewModels\\MainViewModels.cs",
-              "RelativeToolTip": "Ariketa1\\ViewModels\\MainViewModels.cs",
-              "ViewState": "AgIAAPsAAAAAAAAAAAAkwMYAAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-13T11:36:38.311Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "mainWindow.xaml",
-              "DocumentMoniker": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\Views\\mainWindow.xaml",
-              "RelativeDocumentMoniker": "Ariketa1\\Views\\mainWindow.xaml",
-              "ToolTip": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\Views\\mainWindow.xaml",
-              "RelativeToolTip": "Ariketa1\\Views\\mainWindow.xaml",
-              "ViewState": "AgIAAGkAAAAAAAAAAAAAAGMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-11-13T12:32:04.719Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "mainWindow.xaml.cs",
-              "DocumentMoniker": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\Views\\mainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "Ariketa1\\Views\\mainWindow.xaml.cs",
-              "ToolTip": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\Views\\mainWindow.xaml.cs",
-              "RelativeToolTip": "Ariketa1\\Views\\mainWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-13T11:44:13.751Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "ReservedDialog.xaml.cs",
-              "DocumentMoniker": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\Views\\ReservedDialog.xaml.cs",
-              "RelativeDocumentMoniker": "Ariketa1\\Views\\ReservedDialog.xaml.cs",
-              "ToolTip": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\Views\\ReservedDialog.xaml.cs",
-              "RelativeToolTip": "Ariketa1\\Views\\ReservedDialog.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-13T11:38:44.955Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "SeatControl.xaml.cs",
-              "DocumentMoniker": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\Views\\SeatControl.xaml.cs",
-              "RelativeDocumentMoniker": "Ariketa1\\Views\\SeatControl.xaml.cs",
-              "ToolTip": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\Views\\SeatControl.xaml.cs",
-              "RelativeToolTip": "Ariketa1\\Views\\SeatControl.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-13T11:37:44.635Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "ReservedDialog.xaml",
-              "DocumentMoniker": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\Views\\ReservedDialog.xaml",
-              "RelativeDocumentMoniker": "Ariketa1\\Views\\ReservedDialog.xaml",
-              "ToolTip": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\Views\\ReservedDialog.xaml",
-              "RelativeToolTip": "Ariketa1\\Views\\ReservedDialog.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-11-13T11:38:03.019Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "SeatControl.xaml",
-              "DocumentMoniker": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\Views\\SeatControl.xaml",
-              "RelativeDocumentMoniker": "Ariketa1\\Views\\SeatControl.xaml",
-              "ToolTip": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\Views\\SeatControl.xaml",
-              "RelativeToolTip": "Ariketa1\\Views\\SeatControl.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-11-13T11:37:28.064Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Ariketa1.csproj",
-              "DocumentMoniker": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\Ariketa1.csproj",
-              "RelativeDocumentMoniker": "Ariketa1\\Ariketa1.csproj",
-              "ToolTip": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\Ariketa1.csproj",
-              "RelativeToolTip": "Ariketa1\\Ariketa1.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-11-13T11:35:28.944Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Reservation.cs",
-              "DocumentMoniker": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\Models\\Reservation.cs",
-              "RelativeDocumentMoniker": "Ariketa1\\Models\\Reservation.cs",
-              "ToolTip": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\Models\\Reservation.cs",
-              "RelativeToolTip": "Ariketa1\\Models\\Reservation.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-13T11:34:40.149Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "SeatViewModels.cs",
-              "DocumentMoniker": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\ViewModels\\SeatViewModels.cs",
-              "RelativeDocumentMoniker": "Ariketa1\\ViewModels\\SeatViewModels.cs",
-              "ToolTip": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\ViewModels\\SeatViewModels.cs",
-              "RelativeToolTip": "Ariketa1\\ViewModels\\SeatViewModels.cs",
-              "ViewState": "AgIAAHQAAAAAAAAAAADwv3AAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-13T11:36:56.592Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Seat.cs",
-              "DocumentMoniker": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\Models\\Seat.cs",
-              "RelativeDocumentMoniker": "Ariketa1\\Models\\Seat.cs",
-              "ToolTip": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\Models\\Seat.cs",
-              "RelativeToolTip": "Ariketa1\\Models\\Seat.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-13T11:34:54.998Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "ReservationRepository.cs",
-              "DocumentMoniker": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\Services\\ReservationRepository.cs",
-              "RelativeDocumentMoniker": "Ariketa1\\Services\\ReservationRepository.cs",
-              "ToolTip": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\Services\\ReservationRepository.cs",
-              "RelativeToolTip": "Ariketa1\\Services\\ReservationRepository.cs",
-              "ViewState": "AgIAAL4AAAAAAAAAAAAuwNAAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-13T11:35:54.702Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Views\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "Views\\MainWindow.xaml.cs",
-              "ToolTip": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Views\\MainWindow.xaml.cs",
-              "RelativeToolTip": "Views\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-13T11:52:09.174Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "MainWindow.xaml",
-              "DocumentMoniker": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Views\\MainWindow.xaml",
-              "RelativeDocumentMoniker": "Views\\MainWindow.xaml",
-              "ToolTip": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Views\\MainWindow.xaml",
-              "RelativeToolTip": "Views\\MainWindow.xaml",
-              "ViewState": "AgIAAD8AAAAAAAAAAAAUwBIAAAAzAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-11-13T11:52:00.928Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "App.xaml.cs",
-              "DocumentMoniker": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\App.xaml.cs",
-              "RelativeDocumentMoniker": "Ariketa1\\App.xaml.cs",
-              "ToolTip": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\App.xaml.cs",
-              "RelativeToolTip": "Ariketa1\\App.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-13T11:39:38.307Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "ResourcePart.cs",
-              "DocumentMoniker": "C:\\Users\\ik012982i18\\AppData\\Local\\Temp\\.vsdbgsrc\\b49ace08f4cd26a4f275d628999a0f91ccb8a1892704530d9e6f5bd1284082f1\\ResourcePart.cs",
-              "ToolTip": "C:\\Users\\ik012982i18\\AppData\\Local\\Temp\\.vsdbgsrc\\b49ace08f4cd26a4f275d628999a0f91ccb8a1892704530d9e6f5bd1284082f1\\ResourcePart.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAApwCcAAAAEAAAAAQAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-13T11:43:00.212Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "mainWindow.xaml",
-              "DocumentMoniker": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\Views\\mainWindow.xaml",
-              "RelativeDocumentMoniker": "Ariketa1\\Views\\mainWindow.xaml",
-              "ToolTip": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\Views\\mainWindow.xaml",
-              "RelativeToolTip": "Ariketa1\\Views\\mainWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-11-13T12:24:04.868Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
               "Title": "MainViewModels.cs",
-              "DocumentMoniker": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\ViewModels\\MainViewModels.cs",
+              "DocumentMoniker": "D:\\Jaime\\DI\\GarraioPublikoa\\ViewModels\\MainViewModels.cs",
               "RelativeDocumentMoniker": "ViewModels\\MainViewModels.cs",
-              "ToolTip": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\ViewModels\\MainViewModels.cs",
+              "ToolTip": "D:\\Jaime\\DI\\GarraioPublikoa\\ViewModels\\MainViewModels.cs",
               "RelativeToolTip": "ViewModels\\MainViewModels.cs",
-              "ViewState": "AgIAAKcAAAAAAAAAAAAqwMEAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-13T12:04:00.213Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 1,
               "Title": "mainWindow.g.cs",
-              "DocumentMoniker": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\obj\\Debug\\net8.0-windows\\Views\\mainWindow.g.cs",
+              "DocumentMoniker": "D:\\Jaime\\DI\\GarraioPublikoa\\Ariketa1\\obj\\Debug\\net8.0-windows\\Views\\mainWindow.g.cs",
               "RelativeDocumentMoniker": "Ariketa1\\obj\\Debug\\net8.0-windows\\Views\\mainWindow.g.cs",
-              "ToolTip": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\obj\\Debug\\net8.0-windows\\Views\\mainWindow.g.cs",
+              "ToolTip": "D:\\Jaime\\DI\\GarraioPublikoa\\Ariketa1\\obj\\Debug\\net8.0-windows\\Views\\mainWindow.g.cs",
               "RelativeToolTip": "Ariketa1\\obj\\Debug\\net8.0-windows\\Views\\mainWindow.g.cs",
-              "ViewState": "AgIAACQAAAAAAAAAAAApwDMAAAAUAAAAAAAAAA==",
+              "ViewState": "AgIAADsAAAAAAAAAAAAAADMAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-13T11:52:34.35Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 0,
               "Title": "App.xaml",
-              "DocumentMoniker": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\App.xaml",
+              "DocumentMoniker": "D:\\Jaime\\DI\\GarraioPublikoa\\Ariketa1\\App.xaml",
               "RelativeDocumentMoniker": "Ariketa1\\App.xaml",
-              "ToolTip": "D:\\Jaime\\DI\\GarraioPublikoa-main\\GarraioPublikoa-main\\Ariketa1\\App.xaml",
+              "ToolTip": "D:\\Jaime\\DI\\GarraioPublikoa\\Ariketa1\\App.xaml",
               "RelativeToolTip": "Ariketa1\\App.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2025-11-13T11:39:23.59Z",
               "EditorCaption": ""
